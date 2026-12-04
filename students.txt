@@ -1,0 +1,5 @@
+SV001|Nguyen Van An|8.0
+SV002|Tran Thi Binh|7.5
+SV003|Le Van Cuong|9.0
+SV004|Pham Thi Dung|4.0
+SV005|Hoang Minh Hieu|5.0
